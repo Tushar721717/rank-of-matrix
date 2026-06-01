@@ -1,1 +1,0 @@
-# rank-of-matrix
